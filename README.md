@@ -92,6 +92,6 @@ Sau khi khởi chạy thành công, trình duyệt sẽ tự động mở giao d
 - **Hiệu năng trên tập Test độc lập (736 mẫu):**
   - **Accuracy:** `92.26%` | **Macro F1-Score:** `92.17%` | **Precision:** `92.01%` | **Recall:** `92.46%`
 - **Thử nghiệm thực tế trên 300 bình luận Trailer phim _"Lật Mặt 7: Một Điều Ước"_:**
-  - 🟢 **Tích cực:** 215 bình luận (`71.67%`)
-  - 🔴 **Tiêu cực:** 84 bình luận (`28.00%`)
-  - ⚪ **Không xác định (Lọc nhiễu):** 1 bình luận (`0.33%`)
+  - 🟢 **Tích cực:** 237 bình luận (`79.0%`)
+  - 🔴 **Tiêu cực:** 61 bình luận (`29.0%`)
+  - ⚪ **Không xác định (Lọc nhiễu):** 2 bình luận (`0.7%`)
