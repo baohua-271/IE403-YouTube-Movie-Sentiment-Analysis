@@ -9,13 +9,13 @@
 - **Môn học:** Khai thác dữ liệu truyền thông (IE403)
 - **Giảng viên hướng dẫn:** TS. Nguyễn Văn Kiệt
 
-| STT | Vai trò              | Họ và tên           | MSSV     | Nhiệm vụ chính                                                               |
-| :-: | :------------------- | :------------------ | :------- | :--------------------------------------------------------------------------- |
-|  1  | **Project Lead**     | Hứa Gia Bảo         | 23520099 | Lập kế hoạch, đề cương, kiểm thử toàn trình và tổng hợp báo cáo              |
-|  2  | **Data Engineer**    | _[Điền họ tên TV1]_ | _[MSSV]_ | Khảo sát ViMovieABSA, xây dựng `clean_data.py`, chia tập Train/Val/Test      |
-|  3  | **AI/ML Engineer 1** | _[Điền họ tên TV2]_ | _[MSSV]_ | Huấn luyện & đối sánh 3 mô hình (CafeBERT, PhoBERT-base, ViSoBERT)           |
-|  4  | **AI/ML Engineer 2** | _[Điền họ tên TV3]_ | _[MSSV]_ | Đánh giá tập Test, viết `crawler_youtube.py`, `inference.py` và test thực tế |
-|  5  | **Web Developer**    | Ngô Chấn Phong      | 23521166 | Xây dựng giao diện Web Streamlit (`app.py`) và trực quan hóa Dashboard       |
+| STT | Vai trò              | Họ và tên          | MSSV     | Nhiệm vụ chính                                                               |
+| :-: | :------------------- | :----------------- | :------- | :--------------------------------------------------------------------------- |
+|  1  | **Project Lead**     | Hứa Gia Bảo        | 23520099 | Lập kế hoạch, đề cương, kiểm thử toàn trình và tổng hợp báo cáo              |
+|  2  | **Data Engineer**    | Phạm Đức Sơn       | 23521359 | Khảo sát ViMovieABSA, xây dựng `clean_data.py`, chia tập Train/Val/Test      |
+|  3  | **AI/ML Engineer 1** | Hồ Anh Quốc        | 23521300 | Huấn luyện & đối sánh 3 mô hình (CafeBERT, PhoBERT-base, ViSoBERT)           |
+|  4  | **AI/ML Engineer 2** | Phan Thế Thanh Sơn | 23521364 | Đánh giá tập Test, viết `crawler_youtube.py`, `inference.py` và test thực tế |
+|  5  | **Web Developer**    | Ngô Chấn Phong     | 23521166 | Xây dựng giao diện Web Streamlit (`app.py`) và trực quan hóa Dashboard       |
 
 ---
 
