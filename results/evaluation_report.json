@@ -1,0 +1,45 @@
+{
+    "model": "CafeBERT (uitnlp/CafeBERT)",
+    "test_samples": 736,
+    "accuracy": 0.9225543478260869,
+    "precision_macro": 0.9201277480689245,
+    "recall_macro": 0.9246218518935555,
+    "macro_f1": 0.9217417095869764,
+    "confusion_matrix": [
+        [
+            302,
+            19
+        ],
+        [
+            38,
+            377
+        ]
+    ],
+    "classification_report": {
+        "Tiêu cực": {
+            "precision": 0.888235294117647,
+            "recall": 0.940809968847352,
+            "f1-score": 0.913767019667171,
+            "support": 321.0
+        },
+        "Tích cực": {
+            "precision": 0.952020202020202,
+            "recall": 0.908433734939759,
+            "f1-score": 0.9297163995067818,
+            "support": 415.0
+        },
+        "accuracy": 0.9225543478260869,
+        "macro avg": {
+            "precision": 0.9201277480689245,
+            "recall": 0.9246218518935555,
+            "f1-score": 0.9217417095869764,
+            "support": 736.0
+        },
+        "weighted avg": {
+            "precision": 0.9242009690898757,
+            "recall": 0.9225543478260869,
+            "f1-score": 0.922760216179995,
+            "support": 736.0
+        }
+    }
+}
