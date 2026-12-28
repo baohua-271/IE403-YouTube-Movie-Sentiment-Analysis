@@ -47,7 +47,8 @@
 
 Mở Terminal / Command Prompt và chạy lệnh sau:
 
-    git clone https://github.com
+    git clone https://github.com/baohua-271/IE403-YouTube-Movie-Sentiment-Analysis.git
+
     cd IE403-YouTube-Movie-Sentiment-Analysis
 
 ### Bước 2: Tạo môi trường ảo và cài đặt thư viện cần thiết

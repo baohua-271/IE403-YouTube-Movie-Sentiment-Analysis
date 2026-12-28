@@ -37,8 +37,8 @@ youtube_url = st.text_input(
 limit = st.slider(
     label="Số lượng bình luận tối đa cần cào:",
     min_value=10,
-    max_value=500,
-    value=100,
+    max_value=300,
+    value=300,
     step=10,
 )
 
